@@ -71,9 +71,10 @@ tristan = {
 ### `$ tail -f activity.log`
 
 <!-- ACTIVITY:START -->
-- **[afoqt-study-library](https://github.com/tjoliveros25/afoqt-study-library)**: Unofficial, cadet-built library of official and free resources for the AFOQT and TBAS · _updated Dec 28, 2026_
-- **[cmmc-preflight](https://github.com/tjoliveros25/cmmc-preflight)**: Browser-only CMMC readiness checker for Terraform plans · _updated Nov 2026_
-- **[htb-research-helper](https://github.com/tjoliveros25/htb-research-helper)**: Evidence helper for the HTB AI-generated pentest report study · _updated Oct 2026_
+- **[tjoliveros25.github.io](https://github.com/tjoliveros25/tjoliveros25.github.io)** · _updated Dec 29, 2026_
+- **[afoqt-study-library](https://github.com/tjoliveros25/afoqt-study-library)** · _updated Dec 28, 2026_
+- **[cmmc-preflight](https://github.com/tjoliveros25/cmmc-preflight)** · _updated Nov 19, 2026_
+- **[htb-research-helper](https://github.com/tjoliveros25/htb-research-helper)** · _updated Aug 21, 2026_
 
 <sub>Updated automatically by a GitHub Action.</sub>
 <!-- ACTIVITY:END -->
