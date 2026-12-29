@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://tjoliveros25.github.io"><img src="https://img.shields.io/badge/Portfolio-tjoliveros25.github.io-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0a1020" alt="Portfolio"></a>
+  <a href="mailto:tristan.oliveros.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1020" alt="Email"></a>
   <a href="https://www.linkedin.com/in/tristan-james-oliveros/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1020" alt="LinkedIn"></a>
   <a href="https://www.credly.com/users/tristan-james-oliveros"><img src="https://img.shields.io/badge/Credly-Badges-ff6b00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0a1020" alt="Credly"></a>
 </p>
@@ -81,4 +82,4 @@ tristan = {
 
 ### `$ ./connect.sh`
 
-[Portfolio](https://tjoliveros25.github.io) · [LinkedIn](https://www.linkedin.com/in/tristan-james-oliveros/) · [Credly](https://www.credly.com/users/tristan-james-oliveros) · or open the terminal on my site and type `contact`
+[Portfolio](https://tjoliveros25.github.io) · [Email](mailto:tristan.oliveros.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tristan-james-oliveros/) · [Credly](https://www.credly.com/users/tristan-james-oliveros) · or open the terminal on my site and type `contact`
