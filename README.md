@@ -30,6 +30,8 @@ tristan = {
 | [**CMMC Preflight**](https://github.com/tjoliveros25/cmmc-preflight) · [live](https://cmmc-preflight.vercel.app) · 🏆 1st place, NPower + MetLife Hackathon | Browser-only checker that tests a defense supplier's Terraform plan against 10 NIST SP 800-171 settings and explains each fix | JavaScript · Terraform · AWS |
 | [**HTB Research Helper**](https://github.com/tjoliveros25/htb-research-helper) · [v2 by @JxDog72](https://github.com/JxDog72/htb-helper-v2) | Collects and validates evidence for a study on AI-generated penetration-test reports; continued by teammate @JxDog72 as an HTB lab field notebook | Python · Nmap · Linux |
 | [**AFOQT Study Library**](https://github.com/tjoliveros25/afoqt-study-library) | Open index of official and free AFOQT & TBAS resources for cadets | Markdown · GitHub Actions |
+| [**Seatsmith**](https://github.com/tjoliveros25/seatsmith) · [live](https://seatsmith-lemon.vercel.app/) | Seating planner for formal events: draw the room to scale, seat every guest, then run the door on the night | HTML · JavaScript · Supabase |
+| [**Warrior Knowledge**](https://github.com/tjoliveros25/det607-warrior-knowledge) · [live](https://det607-warrior-knowledge.vercel.app/) | Six-week study site for AFROTC Det 607 cadets with flashcards, picture questions, a timeline and a practice test | HTML · CSS · JavaScript |
 | [**tjoliveros25.github.io**](https://github.com/tjoliveros25/tjoliveros25.github.io) | My portfolio: a terminal intro that opens into a mission briefing | HTML · CSS · JavaScript |
 
 ### `$ cat scoreboard.txt`
