@@ -74,9 +74,9 @@ tristan = {
 ### `$ tail -f activity.log`
 
 <!-- ACTIVITY:START -->
+- **[diningin](https://github.com/tjoliveros25/diningin)** · _updated Jan 1, 2027_
 - **[det607-warrior-knowledge](https://github.com/tjoliveros25/det607-warrior-knowledge)** · _updated Dec 31, 2026_
 - **[tjoliveros25.github.io](https://github.com/tjoliveros25/tjoliveros25.github.io)** · _updated Dec 31, 2026_
-- **[diningin](https://github.com/tjoliveros25/diningin)** · _updated Dec 31, 2026_
 - **[afoqt-study-library](https://github.com/tjoliveros25/afoqt-study-library)** · _updated Dec 30, 2026_
 - **[htb-research-helper](https://github.com/tjoliveros25/htb-research-helper)** · _updated Dec 29, 2026_
 - **[cmmc-preflight](https://github.com/tjoliveros25/cmmc-preflight)** · _updated Nov 19, 2026_
