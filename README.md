@@ -1,40 +1,30 @@
-<p align="center">
-  <a href="https://tjoliveros25.github.io"><img src="assets/banner.svg" alt="Tristan James Oliveros — cybersecurity, ICS/SCADA team lead, AFROTC, VICEROY Scholar" width="100%"></a>
-</p>
+<a href="https://tjoliveros25.github.io"><img src="assets/banner.svg" width="100%" alt="Tristan James Oliveros. Cybersecurity student and ICS/SCADA team lead at Fayetteville State, AFROTC Detachment 607, VICEROY Scholar. Open to internships and research."></a>
 
 <p align="center">
-  <a href="https://tjoliveros25.github.io"><img src="https://img.shields.io/badge/Portfolio-tjoliveros25.github.io-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0a1020" alt="Portfolio"></a>
-  <a href="mailto:tristan.oliveros.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1020" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/tristan-james-oliveros/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1020" alt="LinkedIn"></a>
-  <a href="https://www.credly.com/users/tristan-james-oliveros"><img src="https://img.shields.io/badge/Credly-Badges-ff6b00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0a1020" alt="Credly"></a>
+  <a href="https://tjoliveros25.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/tristan-james-oliveros/">LinkedIn</a> ·
+  <a href="https://www.credly.com/users/tristan-james-oliveros">Credly</a> ·
+  <a href="mailto:tristan.oliveros.dev@gmail.com">Email</a>
 </p>
 
-### `$ whoami`
+<img src="assets/cards/stats.svg" width="100%" alt="GitHub stats: commits, pull requests, stars and best streak">
 
-Cybersecurity & Computer Science student at **Fayetteville State University** (Class of 2029), **ICS/SCADA cybersecurity project team leader** in the Intelligence Systems Laboratory, **VICEROY Scholar**, and **Air Force ROTC** cadet with Detachment 607. Former **VA OIT intern**.
+<img src="assets/cards/h-projects.svg" width="100%" alt="Projects">
 
-```python
-# whoami.py
-tristan = {
-    "focus":    ["ICS/SCADA security", "system hardening", "AI-assisted pentest reporting"],
-    "building": ["CMMC Preflight", "research tooling"],
-    "studying": ["CompTIA Security+", "CompTIA A+"],
-    "leading":  ["ICS/SCADA project team", "cyber competition team"],
-}
-```
+<p>
+  <a href="https://cmmc-preflight.vercel.app"><img src="assets/cards/project-cmmc-preflight.svg" width="49%" alt="CMMC Preflight: 1st place, NPower + MetLife Hackathon. Checks a defense supplier's Terraform plan against 10 NIST SP 800-171 settings."></a>
+  <a href="https://diningin.vercel.app/"><img src="assets/cards/project-diningin.svg" width="49%" alt="DiningIn: seating planner for formal events."></a>
+  <a href="https://det607-warrior-knowledge.vercel.app/"><img src="assets/cards/project-det607-warrior-knowledge.svg" width="49%" alt="Warrior Knowledge: six-week study site for AFROTC Det 607 cadets."></a>
+  <a href="https://github.com/tjoliveros25/afoqt-study-library"><img src="assets/cards/project-afoqt-study-library.svg" width="49%" alt="AFOQT Study Library: official and free AFOQT and TBAS resources."></a>
+  <a href="https://github.com/tjoliveros25/htb-research-helper"><img src="assets/cards/project-htb-research-helper.svg" width="49%" alt="HTB Research Helper: evidence collection for a study on AI-generated penetration-test reports."></a>
+  <a href="https://tjoliveros25.github.io"><img src="assets/cards/project-tjoliveros25-github-io.svg" width="49%" alt="Portfolio: a terminal intro that opens into a mission briefing."></a>
+</p>
 
-### `$ ls ~/projects`
+<sub>Code: [cmmc-preflight](https://github.com/tjoliveros25/cmmc-preflight) · [diningin](https://github.com/tjoliveros25/diningin) · [det607-warrior-knowledge](https://github.com/tjoliveros25/det607-warrior-knowledge) · HTB Research Helper v2 continued by [@JxDog72](https://github.com/JxDog72/htb-helper-v2)</sub>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**CMMC Preflight**](https://github.com/tjoliveros25/cmmc-preflight) · [live](https://cmmc-preflight.vercel.app) · 🏆 1st place, NPower + MetLife Hackathon | Browser-only checker that tests a defense supplier's Terraform plan against 10 NIST SP 800-171 settings and explains each fix | JavaScript · Terraform · AWS |
-| [**HTB Research Helper**](https://github.com/tjoliveros25/htb-research-helper) · [v2 by @JxDog72](https://github.com/JxDog72/htb-helper-v2) | Collects and validates evidence for a study on AI-generated penetration-test reports; continued by teammate @JxDog72 as an HTB lab field notebook | Python · Nmap · Linux |
-| [**AFOQT Study Library**](https://github.com/tjoliveros25/afoqt-study-library) | Open index of official and free AFOQT & TBAS resources for cadets | Markdown · GitHub Actions |
-| [**DiningIn**](https://github.com/tjoliveros25/seatsmith) · [live](https://diningin.vercel.app/) | Seating planner for formal events: draw the room to scale, seat every guest, then run the door on the night | HTML · JavaScript · Supabase |
-| [**Warrior Knowledge**](https://github.com/tjoliveros25/det607-warrior-knowledge) · [live](https://det607-warrior-knowledge.vercel.app/) | Six-week study site for AFROTC Det 607 cadets with flashcards, picture questions, a timeline and a practice test | HTML · CSS · JavaScript |
-| [**tjoliveros25.github.io**](https://github.com/tjoliveros25/tjoliveros25.github.io) | My portfolio: a terminal intro that opens into a mission briefing | HTML · CSS · JavaScript |
+<img src="assets/cards/activity.svg" width="100%" alt="Contribution activity for the last six months, current and best streak, and past-year total">
 
-### `$ cat scoreboard.txt`
+<img src="assets/cards/h-scoreboard.svg" width="100%" alt="Scoreboard">
 
 | Result | Competition | Role |
 |---|---|---|
@@ -46,14 +36,14 @@ tristan = {
 | ✓ | VICEROY Chapter 2: Sentinel's Watch · Chapter 3: Iron Vanguard · Operation Phantom Grid, Part 1: Shadow Watch | Team Det 607 |
 | **#1 in NC** (AFJROTC) | CyberPatriot · AFJROTC NC-032 | CyberPatriot Commander |
 
-### `$ cat research.log`
+<img src="assets/cards/h-research.svg" width="100%" alt="Research">
 
 - Leading a paper on **evidence-grounded LLM reconstruction of penetration-test reports** (9 participants, 19 submissions)
 - Built a **12-scenario evaluation framework** for edge vision-language-model spatial reasoning
 - Helped cut the **sim-to-real feature gap by 38.8%** in a synthetic-data pipeline for naval imagery
 - Poster presenter, Laboratory of Analytical Sciences Research Symposium (Dec 2026)
 
-### `$ cat toolbox.txt`
+<img src="assets/cards/h-toolbox.svg" width="100%" alt="Toolbox">
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -67,22 +57,17 @@ tristan = {
   <img src="https://img.shields.io/badge/Nmap-0E4B6B?style=flat-square" alt="Nmap">
 </p>
 
-**Certifications:** ✅ CompTIA Tech+ · ✅ Google IT Support · ✅ IBM SkillsBuild: AI Literacy, Generative AI, Agile Explorer · ✅ Microsoft Office Specialist: Word Expert, Word & PowerPoint Associate · ⏳ CompTIA A+ · ⏳ CompTIA Security+
+| Certifications | Earned ✅ | In progress ⏳ |
+|---|---|---|
+| **CompTIA** | Tech+ | A+ · Security+ |
+| **Google** | IT Support Professional Certificate | |
+| **IBM SkillsBuild** | AI Literacy · Generative AI · Agile Explorer | |
+| **Microsoft** | Office Specialist: Word Expert · Word Associate · PowerPoint Associate | |
 
-[Verify my badges on Credly ↗](https://www.credly.com/users/tristan-james-oliveros)
+[Verify my badges on Credly ↗](https://www.credly.com/users/tristan-james-oliveros) · free and paid certs I'm working through: [Career Launchpad](https://github.com/tjoliveros25/career-launchpad)
 
-### `$ tail -f activity.log`
-
-<!-- ACTIVITY:START -->
-- **[afoqt-study-library](https://github.com/tjoliveros25/afoqt-study-library)** · _updated Dec 30, 2026_
-- **[tjoliveros25.github.io](https://github.com/tjoliveros25/tjoliveros25.github.io)** · _updated Dec 29, 2026_
-- **[seatsmith](https://github.com/tjoliveros25/seatsmith)** · _updated Dec 29, 2026_
-- **[htb-research-helper](https://github.com/tjoliveros25/htb-research-helper)** · _updated Dec 29, 2026_
-- **[cmmc-preflight](https://github.com/tjoliveros25/cmmc-preflight)** · _updated Nov 19, 2026_
-
-<sub>Updated automatically by a GitHub Action.</sub>
-<!-- ACTIVITY:END -->
-
-### `$ ./connect.sh`
+<img src="assets/cards/h-connect.svg" width="100%" alt="Connect">
 
 [Portfolio](https://tjoliveros25.github.io) · [Email](mailto:tristan.oliveros.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tristan-james-oliveros/) · [Credly](https://www.credly.com/users/tristan-james-oliveros) · or open the terminal on my site and type `contact`
+
+<sub>Banner and cards are drawn daily by a GitHub Action in this repo from my public GitHub activity, in the same style as my portfolio.</sub>
